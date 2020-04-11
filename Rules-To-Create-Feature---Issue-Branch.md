@@ -6,3 +6,4 @@ Please follow below rules whenever creating a new branch for feature/issue for d
 
   *  bug - **huzefa-issue-6**
 *    feature - **sonali-feature-8**
+4. Attach respective labels as bug, enhancements etc for better clarity
